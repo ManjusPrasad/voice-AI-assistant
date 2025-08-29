@@ -1,0 +1,15 @@
+{
+  "wake_word": "babe",
+  "aliases": {
+    "yt": "open youtube",
+    "gm": "open gmail",
+    "wa": "open whatsapp",
+    "g": "open google",
+    "t": "time"
+  },
+  "win_apps": {
+    "chrome": "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe",
+    "edge": "C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe",
+    "vscode": "C:\\\\Users\\\\%USERNAME%\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe"
+  }
+}

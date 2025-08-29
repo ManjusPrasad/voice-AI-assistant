@@ -1,0 +1,20 @@
+2025-08-30 05:39:05,713 [INFO] Could not import comtypes.gen, trying to create it.
+2025-08-30 05:39:05,714 [INFO] Created comtypes.gen directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 05:39:05,714 [INFO] Writing __init__.py file: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen\__init__.py'
+2025-08-30 05:39:05,737 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 05:39:05,761 [INFO] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2025-08-30 05:39:05,766 [INFO] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-08-30 05:39:05,851 [INFO] # Generating comtypes.gen.SpeechLib
+2025-08-30 05:39:05,859 [INFO] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2025-08-30 05:39:05,859 [INFO] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2025-08-30 05:39:05,865 [INFO] # Generating comtypes.gen.stdole
+2025-08-30 05:39:34,056 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Manju Prasad\\OneDrive\\Desktop\\voice AI assistant\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-30 05:39:34,056 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 05:40:51,477 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Manju Prasad\\OneDrive\\Desktop\\voice AI assistant\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-30 05:40:51,478 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 05:41:12,646 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Manju Prasad\\OneDrive\\Desktop\\voice AI assistant\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-30 05:41:12,647 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 05:42:34,921 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Manju Prasad\\OneDrive\\Desktop\\voice AI assistant\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-30 05:42:34,921 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
+2025-08-30 06:19:55,678 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\Manju Prasad\\OneDrive\\Desktop\\voice AI assistant\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-30 06:19:55,679 [INFO] Using writeable comtypes cache directory: 'C:\Users\Manju Prasad\OneDrive\Desktop\voice AI assistant\venv\Lib\site-packages\comtypes\gen'
